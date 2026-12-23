@@ -1,0 +1,10 @@
+{
+  // Static HTML landing. No Worker script — Cloudflare serves the files.
+  // The dashboard Worker name must stay blackink-website.
+  "name": "blackink-website",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

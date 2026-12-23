@@ -1,0 +1,8 @@
+.git
+.github
+.idea
+.claude
+.cursor
+.mcp.json
+node_modules
+*.md
